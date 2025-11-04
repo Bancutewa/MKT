@@ -1,0 +1,18 @@
+#: locale=en
+
+## Tour
+
+### Description
+
+### Title
+tour.name = West Gate 360° 
+
+## Media
+
+### Title
+map_915F3EE7_83D7_D3B1_41B0_6A1E30B6E5B8.label = MASTER PLAN
+panorama_7C4346A4_5EFB_A7CC_41CF_C7E01B58FF46.label = 70m 20F
+panorama_7C55B497_5EFB_DBCC_41D7_3FC12B0CEC98.label = 48m 15F
+panorama_7C56C948_5EF8_ED44_41B7_04B6C9C69E6C.label = 16m 5F
+panorama_7C57A73B_5EFB_66C4_41D1_A7975D1D7C19.label = 32m 10F
+panorama_7CD6488D_5EF8_ABDC_41D3_462D92B681F3.label = CGI

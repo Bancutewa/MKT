@@ -1,0 +1,4 @@
+# Bật rewrite (nếu cần)
+RewriteEngine On
+
+

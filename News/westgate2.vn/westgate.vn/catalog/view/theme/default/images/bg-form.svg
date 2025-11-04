@@ -1,0 +1,18 @@
+<svg  xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="310px" height="200px" viewBox="0 0 310 200" >
+<style type="text/css">
+.st0{fill:#326B68;}
+.st1{fill:#315C5C;}
+.st2{fill:#326361;}
+.st3{fill:#387270;}
+</style>
+<polygon class="st0" points="155,133.3 232,133.3 193.5,66.7 "/>
+<polygon class="st0" points="270.5,66.7 232,0 193.5,66.7 "/>
+<polygon class="st1" points="193.5,66.7 155,0 116.5,66.7 "/>
+<polygon class="st1" points="116.5,66.7 78,133.3 155,133.3 "/>
+<polygon class="st1" points="78,0 1,0 39.5,66.7 "/>
+<polygon class="st2" points="78,133.3 116.5,200 155,133.3 "/>
+<polygon class="st3" points="193.5,200 232,133.3 155,133.3 "/>
+<polygon class="st3" points="309,0 232,0 270.5,66.7 "/>
+<polygon class="st2" points="193.5,66.7 116.5,66.7 155,133.3 "/>
+<polygon class="st3" points="232,133.3 270.5,66.7 193.5,66.7 "/>
+</svg>

@@ -1,0 +1,26 @@
+<svg  xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="500px" height="264px" viewBox="0 0 500 264">
+<style type="text/css">
+.st0{opacity:0.3;fill:#75ABAB;}
+.st1{opacity:0.3;fill:#43807F;}
+.st2{opacity:0.3;fill:#80BBBB;}
+</style>
+<polygon class="st0" points="77.6,132.1 153.9,132.1 115.7,198.1 "/>
+<polygon class="st0" points="192,198.1 153.9,264.2 115.7,198.1 "/>
+<polygon class="st1" points="115.7,198.1 77.6,264.2 39.4,198.1 "/>
+<polygon class="st1" points="39.4,198.1 1.3,132.1 77.6,132.1 "/>
+<polygon class="st2" points="1.3,132.1 39.4,66 77.6,132.1 "/>
+<polygon class="st1" points="115.7,66 153.9,132.1 77.6,132.1 "/>
+<polygon class="st2" points="230.1,264.2 153.9,264.2 192,198.1 "/>
+<polygon class="st2" points="115.7,198.1 39.4,198.1 77.6,132.1 "/>
+<polygon class="st2" points="153.9,132.1 192,198.1 115.7,198.1 "/>
+<polygon class="st0" points="192,66.1 268.2,66.1 230.1,0 "/>
+<polygon class="st1" points="153.8,0 115.7,66.1 192,66.1 "/>
+<polygon class="st2" points="115.7,66.1 153.8,132.2 192,66.1 "/>
+<polygon class="st1" points="424.1,197.8 462.3,263.9 386,263.9 "/>
+<polygon class="st1" points="462.2,131.8 424.1,197.9 500.4,197.9 "/>
+<polygon class="st2" points="424.1,197.9 462.2,264 500.4,197.9 "/>
+<polygon class="st2" points="230.1,132.2 268.2,66.1 192,66.1 "/>
+<polygon class="st2" points="230.1,0 153.8,0 192,66.1 "/>
+<polygon class="st2" points="268.2,66.1 306.4,0 230.1,0 "/>
+<polygon class="st1" points="500.5,0 345.5,0 423,134.2 "/>
+</svg>

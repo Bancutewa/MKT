@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json
+
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:/author
+
+Sitemap: https://vinhomesgreenparadise.org.vn/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

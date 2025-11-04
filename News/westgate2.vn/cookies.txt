@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+westgate.vn	TRUE	/	FALSE	1999999999	PHPSESSID	6ai15udpb956jbttchgg56b091
+westgate.vn	TRUE	/	FALSE	1999999999	language	vi
+
